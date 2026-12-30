@@ -134,6 +134,29 @@ export const DocsView: React.FC = () => {
               parser (<code>src/engine/demos.ts</code> & <code>src/engine/codeParser.ts</code>)
               rather than invoking a native Blood compiler binary.
             </div>
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-white/[0.07] text-xs text-slate-400">
+              <span>
+                Developed by <strong className="text-white">Tarun P Gowda</strong>
+              </span>
+              <div className="flex flex-wrap items-center gap-3">
+                <a
+                  href="https://www.linkedin.com/in/tarun-p-gowda-b25058333/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-[#42A5FF] hover:underline"
+                >
+                  LinkedIn →
+                </a>
+                <a
+                  href="https://github.com/Taruncodes45/Blood_X-ray"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-slate-300 hover:text-white hover:underline"
+                >
+                  GitHub Repo →
+                </a>
+              </div>
+            </div>
           </GlassCard>
 
           <GlassCard className="p-6 space-y-3">

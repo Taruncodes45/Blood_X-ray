@@ -220,3 +220,13 @@ src/
     ├── DemoLabView.tsx                # Community & Software X-Ray Demo Lab
     └── DocsView.tsx                   # Interactive Documentation, ER Diagram, 3D Models & Guide
 ```
+
+---
+
+## Author & Connect
+
+Developed by **Tarun P Gowda**
+
+- **LinkedIn**: [linkedin.com/in/tarun-p-gowda-b25058333](https://www.linkedin.com/in/tarun-p-gowda-b25058333/)
+- **GitHub**: [github.com/Taruncodes45](https://github.com/Taruncodes45)
+- **Repository**: [github.com/Taruncodes45/Blood_X-ray](https://github.com/Taruncodes45/Blood_X-ray)
