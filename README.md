@@ -2,6 +2,8 @@
 
 **See the Invisible. Explore the hidden architecture of software.**
 
+**Live Website:** [https://taruncodes45.github.io/Blood_X-ray/](https://taruncodes45.github.io/Blood_X-ray/)
+
 **BLOOD X-RAY** is a futuristic 3D software intelligence and visualization platform built with React, TypeScript, Vite, Three.js / React Three Fiber, Drei, Framer Motion, and Tailwind CSS. It transforms invisible software execution—stack frames, heap allocations, pointer relationships, function call graphs, data flow, and performance telemetry—into an interactive 3D world.
 
 > **Simulation Notice:** Program execution, memory events, and performance telemetry in BLOOD X-RAY are powered by a deterministic browser-side simulation and trace synthesis engine (`src/engine/demos.ts` and `src/engine/codeParser.ts`) rather than a native compiler binary.
@@ -227,6 +229,7 @@ src/
 
 Developed by **Tarun P Gowda**
 
+- **Live Website**: [taruncodes45.github.io/Blood_X-ray](https://taruncodes45.github.io/Blood_X-ray/)
 - **LinkedIn**: [linkedin.com/in/tarun-p-gowda-b25058333](https://www.linkedin.com/in/tarun-p-gowda-b25058333/)
 - **GitHub**: [github.com/Taruncodes45](https://github.com/Taruncodes45)
 - **Repository**: [github.com/Taruncodes45/Blood_X-ray](https://github.com/Taruncodes45/Blood_X-ray)
